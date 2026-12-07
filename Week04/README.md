@@ -19,6 +19,10 @@
 #### Source Codes
 - [Python](vanilla_implementations/merge_sort.py)
 
+Run the Python merge-sort example now, within your browser:
+
+[![Run the Python merge-sort example on env.now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/BedirT/ACM-ICPC-Preparation?entrypoint=Week04/vanilla_implementations/merge_sort.py)
+
 #### Questions
 - [MERGESORT](http://www.spoj.com/problems/MERGSORT/) | [C++](solutions/mergesort-spoj.cpp) |(_Same as the source code for Python_)
 - [Merge Sort](https://www.codechef.com/problems/MRGSRT) | [C++](solutions/mergesort-codechef.cpp) | [Python](solutions/merge_sort_codechef.py)
