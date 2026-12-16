@@ -13,20 +13,20 @@
 - [CS50](https://www.youtube.com/watch?v=Pr2Jf83_kG0)
 
 #### Written Sources
-- [CommonLounge - Nicetut](https://www.commonlounge.com/discussion/fe6ac441785c44d6a959eab662f15adc)
+- [CommonLounge - Nicetut](https://web.archive.org/web/20211028173408/https://www.commonlounge.com/discussion/fe6ac441785c44d6a959eab662f15adc)
 - [GeeksforGeeks](https://www.geeksforgeeks.org/merge-sort/)
 
 #### Source Codes
 - [Python](vanilla_implementations/merge_sort.py)
 
 #### Questions
-- [MERGESORT](http://www.spoj.com/problems/MERGSORT/) | [C++](solutions/mergesort-spoj.cpp) |(_Same as the source code for Python_)
-- [Merge Sort](https://www.codechef.com/problems/MRGSRT) | [C++](solutions/mergesort-codechef.cpp) | [Python](solutions/merge_sort_codechef.py)
+- [MERGESORT](http://www.spoj.com/problems/MERGSORT/) | (_Same as the source code_)
+- [Merge Sort](https://www.codechef.com/problems/MRGSRT) | [Python](solutions/merge_sort_codechef.py)
 
 ### Applications
 
 #### Questions
-- [Counting Inversions in an Array](https://www.spoj.com/problems/INVCNT/) | [C++](solutions/inversion-count.cpp) | [Java](https://github.com/rajat123456/General-Competitive-Programming-Questions/blob/master/SPOJ(INVCNT).java)
+- [Counting Inversions in an Array](https://www.spoj.com/problems/INVCNT/) | [Java](https://github.com/rajat123456/General-Competitive-Programming-Questions/blob/master/SPOJ(INVCNT).java)
 - [Maximum SubArray](https://leetcode.com/problems/maximum-subarray/description/) | [C++](solutions/maximum-subarray.cpp) | [Java](https://github.com/rajat123456/General-Competitive-Programming-Questions/blob/master/(LeetCode)Maximum%20Sum%20Subaray.java)	
 
 ## Binary Search
@@ -35,7 +35,7 @@
 - [Youtube - Reallearning](https://www.youtube.com/watch?v=vohuRrwbTT4)
 
 #### Written Sources
-- [Topcoder](https://www.topcoder.com/community/data-science/data-science-tutorials/binary-search/)
+- [Topcoder](https://www.topcoder.com/thrive/articles/Binary%20Search)
 - [Wikipedia](https://en.wikipedia.org/wiki/Binary_search_algorithm)
 - [Interview Cake](https://www.interviewcake.com/concept/java/binary-search) 
 

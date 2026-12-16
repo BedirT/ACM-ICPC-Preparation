@@ -6,7 +6,7 @@
 #### [Tutorial]()
 
 #### Other Study Sources
-- [HackerEarth](https://www.hackerearth.com/practice/notes/bit-manipulation/)
+- [HackerEarth](https://web.archive.org/web/20260421075747/https://www.hackerearth.com/practice/notes/bit-manipulation/)
 - [InterviewBit](https://www.interviewbit.com/courses/programming/topics/bit-manipulation/)
 
 #### Full Question Set

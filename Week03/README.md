@@ -6,8 +6,8 @@
 - [CS50](https://www.youtube.com/watch?v=aQiWF4E8flQ)
 
 #### Written Sources
-- [algolist.net](http://www.algolist.net/Algorithms/Sorting/Quicksort) 
-- [GeeksforGeeks](http://quiz.geeksforgeeks.org/quick-sort/)
+- [VisuAlgo (interactive)](https://visualgo.net/en/sorting)
+- [GeeksforGeeks](https://www.geeksforgeeks.org/dsa/quick-sort-algorithm/)
 - [Topcoder](https://www.topcoder.com/thrive/articles/Sorting)
  
 #### Source Codes

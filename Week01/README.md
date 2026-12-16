@@ -38,7 +38,7 @@
 
 ## Modular Exponentiation
 
-#### [Tutorial](http://nadide.github.io/Modular-Exponentiation/)
+#### [Tutorial](https://web.archive.org/web/20201008061745/http://nadide.github.io/Modular-Exponentiation/)
  
 #### Written Sources
 - [Topcoder](https://www.topcoder.com/thrive/articles/Primality%20Testing%20:%20Non-deterministic%20Algorithms) 

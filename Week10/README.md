@@ -22,7 +22,7 @@
 
 ## Max Flow / Min Cut
 
-#### [Tutorial](https://irasuna.github.io/2016/network-flow/)
+#### [Tutorial](https://cp-algorithms.com/graph/edmonds_karp.html)
 
 #### Other Study Sources
 - [GeeksforGeeks](http://www.geeksforgeeks.org/ford-fulkerson-algorithm-for-maximum-flow-problem/)

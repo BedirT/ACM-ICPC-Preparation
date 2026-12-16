@@ -25,7 +25,7 @@
 - [KhanAcademy](https://www.khanacademy.org/computing/computer-science/algorithms/breadth-first-search/a/the-breadth-first-search-algorithm)
 - [GeeksforGeeks](https://www.geeksforgeeks.org/breadth-first-traversal-for-a-graph/)
 - [HackerEarth](https://www.hackerearth.com/practice/algorithms/graphs/breadth-first-search/tutorial/)
-- [Topcoder](https://www.topcoder.com/community/competitive-programming/tutorials/introduction-to-graphs-and-their-data-structures-section-2/#breadth)
+- [Topcoder](https://www.topcoder.com/thrive/articles/Introduction%20to%20Graphs%20and%20Their%20Data%20Structures%20part%202%3A%20Searching%20a%20Graph#BreadthFirstSearch)
  
 #### Source Codes
 - C++ | [s0](https://github.com/BedirT/AlgorithmsL/blob/master/Algorithms/Graph/bfs.cpp), [s1](https://github.com/BedirT/Algorithms_and_DS/blob/master/Algorithms/Graph/bfs_simple.cpp)	
@@ -35,7 +35,7 @@
 #### Questions
 - [BFS Shortest Reach](https://www.hackerrank.com/challenges/bfsshortreach) | [C++](https://github.com/BedirT/AlgorithmsL/blob/master/Problems/HackerRank/Algorithms/Graph%20Theory/Breadth%20First%20Search%20_%20Shortest%20Reach.cpp), [C](https://github.com/nadide/ACM-ICPC/blob/master/problems/hackerrank/graph/breadthFirstSearchShortestPath.c)
 - [Hike](http://www.spoj.com/problems/HIKE/) | [Python](solutions/hike.py)
-- [Herding](http://www.spoj.com/problems/HERDING/) | [Python](solutions/herding.py), [C++](solution/herding.cpp)
+- [Herding](http://www.spoj.com/problems/HERDING/) | [Python](solutions/herding.py), [C++](solutions/herding.cpp)
 
 
 
@@ -48,7 +48,7 @@
 #### Written Sources
 - [GeeksForGeeks](http://www.geeksforgeeks.org/depth-first-traversal-for-a-graph/)
 - [VisualAlgo](http://visualgo.net/dfsbfs)
-- [Topcoder](https://www.topcoder.com/community/competitive-programming/tutorials/introduction-to-graphs-and-their-data-structures-section-2/#depth)
+- [Topcoder](https://www.topcoder.com/thrive/articles/Introduction%20to%20Graphs%20and%20Their%20Data%20Structures%20part%202%3A%20Searching%20a%20Graph#DepthFirstSearch)
  
 #### Source Codes
 - C++ | [s0](https://github.com/BedirT/AlgorithmsL/blob/master/Algorithms/Graph/dfs.cpp)

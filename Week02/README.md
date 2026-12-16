@@ -24,7 +24,7 @@
 
 #### Source Codes
 - Python | [s0](vanilla_implementations/gcd_lcm.py)
-- C++ | [s0](https://github.com/BedirT/AlgorithmsL/blob/master/Algorithms/Math/GCD%20and%20LCM%20Euclid%20Algorithm.cpp), [s1](https://github.com/nadide/ACM-ICPC/blob/master/codes/math_LCM.cpp)
+- C++ | [s0](https://github.com/BedirT/AlgorithmsL/blob/master/Algorithms/Math/GCD%20and%20LCM%20Euclid%20Algorithm.cpp), [s1](https://github.com/nadide/ACM-ICPC/blob/master/codes/math_LCM.c)
 
 #### Questions
 - [Nth Magical Number](https://leetcode.com/problems/nth-magical-number/) | [C++](solutions/nth-magical-number.cpp)
@@ -34,7 +34,8 @@
 ## Long Arithmetic (Multi, Sum, Sub)
 
 #### Written Sources
-- [HackerEarth](https://www.hackerearth.com/practice/notes/get-the-modulo-of-a-very-large-number-that-cannot-be-stored-in-any-data-type-in-cc-1/)
+- [HackerEarth (archived)](https://web.archive.org/web/20211128165717/https://www.hackerearth.com/practice/notes/get-the-modulo-of-a-very-large-number-that-cannot-be-stored-in-any-data-type-in-cc-1/)
+- [cp-algorithms: Arbitrary-Precision Arithmetic](https://cp-algorithms.com/algebra/big-integer.html)
  
 #### Source Codes *(Summation)*
 - C++ | [s0](https://github.com/BedirT/Algorithms_and_DS/blob/master/Algorithms/Math/extra_long_sum.cpp)

@@ -26,7 +26,7 @@
 - [Youtube - ONeill Code](https://www.youtube.com/watch?v=jaNZ83Q3QGc&t=205s)
 
 #### Source Codes
-- [BedirT](https://github.com/NAU-ACM/ICPC-Question-Solving/blob/master/BedirT/Chapter%203/UVa%20-%2000357.cpp)
+- [BedirT](https://github.com/NAU-ACM/ICPC-Question-Solving/blob/master/BedirT/Chapter%203/UVa%20-%20357.cpp)
 
 #### Questions
 - [Let me count the ways](https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=293)
@@ -35,7 +35,7 @@
 
 ## Kadane
 
-> [Tutorial](http://bedirtapkan.com/Kadane's-Algorithm/)
+> [Tutorial](https://bedirtapkan.com/notebook/kadane/)
 
 #### Other Study Sources
 - [GeeksforGeeks](http://www.geeksforgeeks.org/largest-sum-contiguous-subarray/)

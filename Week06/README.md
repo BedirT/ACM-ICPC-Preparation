@@ -7,7 +7,7 @@
 
 #### Written Sources
 - [GeeksForGeeks - Introduction to Linked List](https://www.geeksforgeeks.org/linked-list-set-1-introduction/)
-- [CS CMU](https://www.cs.cmu.edu/~adamchik/15-121/lectures/Linked%20Lists/linked%20lists.html)
+- [CS CMU](https://web.archive.org/web/20201107061011/https://www.cs.cmu.edu/~adamchik/15-121/lectures/Linked%20Lists/linked%20lists.html)
 - [Tutorialpoint](https://www.tutorialspoint.com/data_structures_algorithms/linked_list_algorithms.htm)
 
 #### Questions
@@ -34,7 +34,7 @@
 - 
 #### Written Sources
 - [GeeksForGeeks](http://www.geeksforgeeks.org/greedy-algorithms-set-6-dijkstras-shortest-path-algorithm/)
-- [Topcoder](https://www.topcoder.com/community/competitive-programming/tutorials/introduction-to-graphs-and-their-data-structures-section-3/#dijkstra)
+- [Topcoder](https://www.topcoder.com/thrive/articles/Introduction%20to%20Graphs%20and%20Their%20Data%20Structures%20part%203%3A%20Finding%20the%20Best%20Path%20through%20a%20Graph#DijkstraHeapmethod)
  
 #### Source Codes
 - C++ | [s0](https://github.com/BedirT/AlgorithmsL/blob/master/Algorithms/Graph/dijkstra.cpp)
@@ -43,7 +43,7 @@
 #### Questions
 - [Djikstra Shortest Reach](https://www.hackerrank.com/challenges/dijkstrashortreach) | [C](https://github.com/nadide/ACM-ICPC/blob/master/problems/hackerrank/graph/dijkstraShortestPath.c), [C++](https://github.com/BedirT/AlgorithmsL/blob/master/Problems/HackerRank/Algorithms/Graph%20Theory/Dijkstra_Shortest%20Reach%202.cpp)
 - [Travel cost](http://www.spoj.com/problems/TRVCOST/) | [C++](https://github.com/BedirT/AlgorithmsL/blob/master/Problems/Curriculum%20Q's/Week%205/TRVCOST%20-%20Travelling%20cost.cpp) 
-- [Small Quiz by GeeksForGeeks](http://quiz.geeksforgeeks.org/algorithms/graph-shortest-paths/)
+- [Small Quiz by GeeksForGeeks](https://www.geeksforgeeks.org/quizzes/top-mcqs-on-shortest-paths-in-graphs-with-answers/)
 
 
 
@@ -68,7 +68,7 @@
 
 #### Written Sources
 - [GeeksForGeeks](http://www.geeksforgeeks.org/dynamic-programming-set-16-floyd-warshall-algorithm/)
-- [Topcoder](https://www.topcoder.com/community/competitive-programming/tutorials/introduction-to-graphs-and-their-data-structures-section-3/#floydWarshall)
+- [Topcoder](https://www.topcoder.com/thrive/articles/Introduction%20to%20Graphs%20and%20Their%20Data%20Structures%20part%203%3A%20Finding%20the%20Best%20Path%20through%20a%20Graph#FloydWarshall)
  
 #### Source Codes
 - C++ | [s0](https://github.com/BedirT/Algorithms_and_DS/blob/master/Algorithms/Dynamic/Floyd%20Warshall.cpp)
